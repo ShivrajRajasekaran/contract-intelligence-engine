@@ -1,0 +1,40 @@
+[
+    {
+        "q": "What vector database does the RAG project use?",
+        "expect": [
+            "chromadb"
+        ]
+    },
+    {
+        "q": "How many free credits does Firecrawl give per month?",
+        "expect": [
+            "1,000"
+        ]
+    },
+    {
+        "q": "What mode should the GitHub MCP server start in?",
+        "expect": [
+            "read-only"
+        ]
+    },
+    {
+        "q": "Which tools does the support chatbot need?",
+        "expect": [
+            "get_order_status",
+            "start_return",
+            "report_damage"
+        ]
+    },
+    {
+        "q": "How long should the demo video be?",
+        "expect": [
+            "60"
+        ]
+    },
+    {
+        "q": "What is the termination notice period?",
+        "expect": [
+            "not found"
+        ]
+    }
+]
